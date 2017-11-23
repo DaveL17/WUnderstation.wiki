@@ -5,7 +5,7 @@
 [devices](https://github.com/DaveL17/WUnderstation/wiki/devices)  
 [download](https://github.com/DaveL17/WUnderstation/releases)  
 [feature requests](https://github.com/DaveL17/WUnderstation/wiki/features_and_bugs)  
-[forum](http://forums.indigodomo.com/viewforum.php?f=149)  
+[forum](http://forums.indigodomo.com/viewforum.php?f=175&sid=d46bdfd9b4f257091145b624a7736998)  
 [faqs](https://github.com/DaveL17/WUnderstation/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/WUnderstation/wiki/installation)  
 [menu items](https://github.com/DaveL17/WUnderstation/wiki/menu_items)  
