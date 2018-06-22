@@ -9,6 +9,7 @@
 [faqs](https://github.com/DaveL17/WUnderstation/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/WUnderstation/wiki/installation)  
 [menu items](https://github.com/DaveL17/WUnderstation/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/WUnderstation/wiki/privacy)  
 [requirements](https://github.com/DaveL17/WUnderstation/wiki/requirements)  
 [scripting](https://github.com/DaveL17/WUnderstation/wiki/scripting)  
 [triggers](https://github.com/DaveL17/WUnderstation/wiki/triggers)  
