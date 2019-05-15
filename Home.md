@@ -1,4 +1,4 @@
-![WUnderstation Logo](img/img_wunderstationLogo.png)
+![WUnderstation Logo](img/img_wunderstation_logo.png)
 
 **IMPORTANT: due to changes in the pricing model for the Weather Underground API, development of the WUnderstation plugin will cease with the latest release.**
 
